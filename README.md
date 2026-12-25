@@ -1,9 +1,7 @@
 # OrangeFox for Redmi A5 (serenity, Unisoc UMS9230E)
 
-UNTESTED outside the author's device (PixelOS A17, A17.0.4/5 firmware). Ships as a `vendor_boot` image (recovery fragment).
-Flash to `vendor_boot_a` only. Keep your stock vendor_boot dump to restore. Nothing here is flashed for you.
-
-No Xiaomi/Unisoc files are stored in this repo. The workflows and `tools/fetch_rom.sh` take them from the official ROM.
+UNTESTED outside PixelOS A17, (A17.0.4/5 firmware). Ships as a `vendor_boot` image (recovery fragment).
+Flash to `vendor_boot_a` only. Keep your stock vendor_boot dump to restore.
 
 ## Requirements
 - Linux, Python 3, `pip install lz4`, the `lz4` tool
@@ -30,7 +28,7 @@ storage proxies (rpmb, ns, teens, prodnv), tsupplicant boot wiring and a health 
 - MTP does not work (use adb)
 
 ## Credits
-- **auroxion** - device tree, build system, CI and the recovery patches in this repo.
-- **FarrizDesignPro** - device testing.
-- **KSN2redawew** (github.com/KSN2redawew) - several fixes here came from his serenity device tree: the KeyMint OS-version resetprops used in `device/xiaomi/serenity/recovery/root/init.recovery.serenity.rc`, and the vold KeyStorage guard in `tools/patches/0004-vold-KeyStorage-upgraded-blob-guard.patch`.
+- **[Auroxion](https://github.com/auroxion)** - device tree, build system, CI and the recovery patches in this repo.
+- **[FarrizDesignPro1339](https://github.com/farrizdesignpro1339)** - device testing.
+- **[KSN2redawew](https://github.com/KSN2redawew)** - several fixes here came from his serenity device tree: the KeyMint OS-version resetprops used in `device/xiaomi/serenity/recovery/root/init.recovery.serenity.rc`, and the vold KeyStorage guard in `tools/patches/0004-vold-KeyStorage-upgraded-blob-guard.patch`.
 - **rtyutechstudio** - `device/xiaomi/serenity/patch/graphics_drm.cpp`, the DRM/minui fix for this display, which reached us through that tree.
